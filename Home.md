@@ -1,5 +1,5 @@
 ## Use cases for this workshop
-1. I want to be able to access my home page when navigating in '/'
+1. I want to be able to access my home page when navigating in `/`
 2. I want to be able to access all related components in the application in the following routes
     1. Home page (contains all todos): `/todos`
     2. Child to home, contains all today's tasks: `/todos/today`
